@@ -386,7 +386,7 @@
             "video_vae": "视频VAE",
             "audio_vae": "音频VAE",
             "sampling": "采样",
-            "refine": "细化",
+            "refine": "二采放大",
             "face_refine": "面部细化",
             "i2v_groups": "图生视频组",
             "r2v_groups": "参考图生成视频组",
@@ -419,7 +419,7 @@
         }
     },
     "MiniMaxH3DirectorRefineConsole": {
-        "title": "海螺H3导演细化控制台",
+        "title": "海螺H3导演二采放大控制台",
         "inputs": {
             "mode": "模式",
             "upscale_method": "放大方法",
@@ -445,7 +445,7 @@
             "seed": "种子"
         },
         "outputs": {
-            "refine": "细化",
+            "refine": "二采放大",
             "width": "宽度",
             "height": "高度"
         }
