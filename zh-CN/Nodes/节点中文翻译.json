@@ -117292,13 +117292,13 @@
         }
     },
     "Housekeeper": {
-        "title": "管家",
+        "title": "节点对齐",
         "inputs": {},
         "widgets": {},
         "outputs": {}
     },
     "housekeeper-alignment": {
-        "title": "管家对齐",
+        "title": "节点对齐",
         "inputs": {},
         "widgets": {},
         "outputs": {}
